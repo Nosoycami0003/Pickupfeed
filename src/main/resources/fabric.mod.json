@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "pickupfeed",
+  "version": "${version}",
+  "name": "Letritas",
+  "description": "by Kettz",
+  "authors": ["Kettz"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.pickupfeed.PickupFeedClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": ">=26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
